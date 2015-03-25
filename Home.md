@@ -1,6 +1,6 @@
-# Welcome to the cs373-idb wiki! #
+<h1>Welcome to the cs373-idb wiki!</h1>
 
-## Here is a list of the important pages! ## 
+<h2> Here is a list of the important pages! </h2>
 <p>
 
 -About Us
