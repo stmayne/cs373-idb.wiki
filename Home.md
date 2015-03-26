@@ -6,7 +6,7 @@
 <ul>
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/Introduction">Introduction</a></li>
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/RESTful-Apiary-API">Restful API documentation</a></li>
-<li>Flask models</li>
+<li><a href="https://github.com/stmayne/cs373-idb/wiki/Flask-models">Flask models</a></li>
 <li>Unit testing</li>
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/Database-Design">Database Design</a></li>
 <li>Page Diagram</li>
