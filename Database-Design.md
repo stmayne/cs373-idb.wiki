@@ -3,11 +3,9 @@
 <h2>Tables<h2>
 <ul>
  <li>
-  <h3>
-   <h4>Comics</h4>
-    <ul><h5>rows</h5>
-     <li><h6>id</h6></li>
+   <h3>Comics</h4>
+    <ul><h4>Rows:</h5>
+     <li><h5>id</h6></li>
     </ul>
-  </h3>
  </li>
 </ul>
