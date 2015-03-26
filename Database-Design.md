@@ -5,8 +5,8 @@
  <li>
    <h3>Comics</h3>
     <ul><h4>Rows:</h4>
-     <li><h5>id</h5></li>
-     <p>Unique ID for this comic</p>
+     <li><h5>id</h5>
+     <p>Unique ID for this comic</p></li>
     </ul>
  </li>
 </ul>
