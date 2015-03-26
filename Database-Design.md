@@ -6,6 +6,7 @@
    <h3>Comics</h3>
     <ul><h4>Rows:</h4>
      <li><h5>id</h5></li>
+     <br/><p>Unique ID for this comic</p>
     </ul>
  </li>
 </ul>
