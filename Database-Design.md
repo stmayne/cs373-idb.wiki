@@ -5,14 +5,37 @@
  <li>
    <h3>Comics</h3>
     <ul><h4>Rows:</h4>
-     <li><h5>id</h5>
+     <li><h5>id - Integer</h5>
      <p>Unique ID for this comic</p></li>
-     <li><h5>name</h5>
+     <li><h5>name - String</h5>
      <p>The name of this comic book series</p></li>
-     <li><h5></h5>
+     <li><h5>pubdate - Date</h5>
+     <p>The dates during which this comic was published</p></li>
+     <li><h5>Universe - String</h5>
+     <p>The Universe in which this character mostly exists</p></li>
+     <li><h5>Description- String</h5>
+     <p>A short description of this comic book series</p></li>
+     <li><h5>nuissues- Integer</h5>
+     <p>The number of issues in this comic book series</p></li>
+    </ul>
+  <h3>Characters</h3>
+    <ul><h4>Rows:</h4>
+     <li><h5>id - Integer</h5>
+     <p>Unique ID for this character</p></li>
+     <li><h5>name - String</h5>
      <p>The name of this comic book series</p></li>
-     <li><h5>id</h5>
-     <p>Unique ID for this comic</p></li>
+     <li><h5>aliases- String</h5>
+     <p>A list of other names/alter egos for this character separated by commas</p></li>
+     <li><h5>alignment- String</h5>
+     <p>The alignment of the character (eg: hero, villain, other)</p></li>
+     <li><h5>gender- String</h5>
+     <p>The gender of this character</p></li>
+     <li><h5>powers- Integer</h5>
+     <p>A short description of the super powers of this character</p></li>
+     <li><h5>description- Integer</h5>
+     <p>A short description of the character</p></li>
+     <li><h5>picture- Integer</h5>
+     <p>A list of links to images for the profile page of this character separated by commas</p></li>
     </ul>
  </li>
 </ul>
