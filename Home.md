@@ -4,12 +4,12 @@
 <p>
 
 <ul>
-<li>Introduction
-<li>Restful API documentation
-<li>Flask models
-<li>Unit testing
-<li>Database Design
-<li>Page Diagram
-<li>About Us
+<li>I[Introduction ](https://github.com/stmayne/cs373-idb/wiki/Introduction)</li>
+<li>Restful API documentation</li>
+<li>Flask models</li>
+<li>Unit testing</li>
+<li>Database Design</li>
+<li>Page Diagram</li>
+<li>About Us</li>
 </ul>
 </p>
