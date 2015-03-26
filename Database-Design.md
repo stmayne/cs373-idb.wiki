@@ -18,6 +18,7 @@
      <li><h5>nuissues- Integer</h5>
      <p>The number of issues in this comic book series</p></li>
     </ul>
+ <li>
   <h3>Characters</h3>
     <ul><h4>Rows:</h4>
      <li><h5>id - Integer</h5>
