@@ -10,6 +10,6 @@
 <li>Unit testing</li>
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/Database-Design">Database Design</a></li>
 <li>Page Diagram</li>
-<li>About Us</li>
+<li><a href="https://github.com/stmayne/cs373-idb/wiki/About-Us">About Us</a></li>
 </ul>
 </p>
