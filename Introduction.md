@@ -1,3 +1,7 @@
 <h1> Welcome! </h1>
-<h3> To our Marvel Universe version of IMDB </h3>
+<h2> To our Marvel Universe version of IMDB </h2>
 <p> There are so many fans of the Marvel Universe, weather it be through the comic books, the Television shows or the movies, but they share a common problem: The Marvel Universe can get quite confusing at times. With over 7,000 characters, 15,000 comic book issues, and numerous movies and television series, there is a lot of information to try and take in. Our IMDB inspired website is here to help clear the confusion for all those diehard Marvel fans out there. By providing important information some of the most important characters, comics, and TV shows we can help clear up some of the confusion. Not only will the pages have information about the entities themselves, but perhaps more importantly the relationships between them.</p>
+
+<h3> How do I use it? </h3>
+<p> Our page is very simple to use, and can be fun weather your looking for something in particular or not! Once you reach the homepage at http://104.239.137.220/ you have a few options. If you know what you are looking for, go right ahead and type it in the search bar in the center of the screen. This will bring up a list of relevant pages that match your search result.</p>
+<p> If you aren't looking for anything in particular and are more interested in learning about the Marvel Universe by browsing various pages click on the directory page near the top right of the homepage. This will bring up a listing of all the pages separated by the different categories (Characters, Comics, Television Shows). You can then look at the various relationships between entities and jump from page to page!</p>
