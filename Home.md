@@ -8,7 +8,7 @@
 <li>Restful API documentation</li>
 <li>Flask models</li>
 <li>Unit testing</li>
-<li>Database Design</li>
+<li><a href="https://github.com/stmayne/cs373-idb/wiki/Database-Design">Database Design</a></li>
 <li>Page Diagram</li>
 <li>About Us</li>
 </ul>
