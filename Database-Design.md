@@ -7,6 +7,12 @@
     <ul><h4>Rows:</h4>
      <li><h5>id</h5>
      <p>Unique ID for this comic</p></li>
+     <li><h5>name</h5>
+     <p>The name of this comic book series</p></li>
+     <li><h5></h5>
+     <p>The name of this comic book series</p></li>
+     <li><h5>id</h5>
+     <p>Unique ID for this comic</p></li>
     </ul>
  </li>
 </ul>
