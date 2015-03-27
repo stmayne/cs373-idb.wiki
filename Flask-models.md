@@ -1,3 +1,7 @@
+We made Flask models to represent three categories of content: Characters, Comics, and TV shows. The models generally mirror how the content is stored in the database. and the API uses them to serve the data to the website.
+
+
+
 ## Characters
 A model representing a superhero, villain, or other character.
 
