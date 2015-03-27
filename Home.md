@@ -7,7 +7,7 @@
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/Introduction">Introduction</a></li>
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/RESTful-Apiary-API">Restful API documentation</a></li>
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/Flask-models">Flask models</a></li>
-<li>Unit testing</li>
+<li><a href="https://github.com/stmayne/cs373-idb/wiki/Unit-Testing">Unit Testing</a></li>
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/Database-Design">Database Design</a></li>
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/Page-Diagram">Page Diagram</a></li>
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/About-Us">About Us</a></li>
