@@ -9,7 +9,7 @@
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/Flask-models">Flask models</a></li>
 <li>Unit testing</li>
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/Database-Design">Database Design</a></li>
-<li>Page Diagram</li>
+<li><a href="https://github.com/stmayne/cs373-idb/wiki/Page-Diagram">Page Diagram</a></li>
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/About-Us">About Us</a></li>
 </ul>
 </p>
