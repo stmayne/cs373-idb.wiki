@@ -1,4 +1,3 @@
-<h2>Connor Lirot - ccl676</h2>
 <ul><h3>Stats</h3>
                     <li>Commits: 7</li>
                     <li>Issues: 3</li>
