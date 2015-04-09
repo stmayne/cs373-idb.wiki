@@ -32,3 +32,14 @@ A Tv Show is created. It is then added to the Tv Shows table in the database. Ne
 
 ## test_Tv Shows_3
 Two identical Tv Shows are created. Similarly to the second test, the first Tv Show is added to the database. When the second Tv Show is added, the database, if correctly configured, should throw an integrity error because Tv Show names are supposed to be unique. There is a try-except-finally section here that assures that the database performs as expected. Finally, a rollback is performed on the database after the exception, and an assertion checks that nothing was added (since a rollback was performed).
+
+# Characters to TV Shows relationship
+
+## test_CharactersXTvShows_1
+Both a character and tvshow are created, and asserted that they are correctly commited to the database. Then a CharacterTvShowXRef object is created with the ids of the created character and tvshow. The reference is then commited and asserted that the CharacterTvShowXRef table contains that reference.
+
+## test_CharactersXTvShows_2
+One tvshow is created as well as one character. Next, an assertion checks that the two created objects are correctly located in the database. Then, one CharacterTvShowXRef object is created for the relationship between the character and the tvshow. A query to the database to retrieve the created character and tvshow is then made and assertions to show that the character has one tvshows and that the tvshow has only one character is made.
+
+## test_CharactersXTvShows_3
+Two tvshows are created as well as one character. Next, an assertion checks that the three created objects are correctly located in the database. Then, two CharacterTvShowXRef objects are created one for each tv show each mapping to the same character. A query to the database to retrieve the created character and two tvshows are then made and assertions to show that the character has two tvshows and that the tvshows each has only one character is made.
