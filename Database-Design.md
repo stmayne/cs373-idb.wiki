@@ -10,8 +10,10 @@
      <p>Unique ID for this comic</p></li>
      <li><h5>name - String</h5>
      <p>The name of this comic book series</p></li>
-     <li><h5>pubdate - Date</h5>
-     <p>The dates during which this comic was published</p></li>
+     <li><h5>pubstart - String</h5>
+     <p>The date during which this comic was first published</p></li>
+     <li><h5>pubend - String</h5>
+     <p>The date during which this comic's publication ended</p></li>
      <li><h5>Universe - String</h5>
      <p>The Universe in which this comic book mostly exists</p></li>
      <li><h5>Description- String</h5>
@@ -48,14 +50,42 @@
      <p>Unique ID for this television show</p></li>
      <li><h5>name - String</h5>
      <p>The name of this television show</p></li>
-     <li><h5>pubdate - Date</h5>
-     <p>The dates during which this television show was published</p></li>
+     <li><h5>startdate - String</h5>
+     <p>The date during which this television show first broadcasted</p></li>
+     <li><h5>enddate - String</h5>
+     <p>The date during which this show's broadcast ended</p></li>
      <li><h5>Universe - String</h5>
      <p>The Universe in which this television show mostly exists</p></li>
      <li><h5>Description- String</h5>
      <p>A short description of this television show</p></li>
      <li><h5>nuissues- Integer</h5>
      <p>The number of issues(episodes) in this television show</p></li>
+    </ul>
+  </li>
+<li>
+   <h3>CharacterTvShowXRef</h3>
+    <ul><h4>Rows:</h4>
+     <li><h5>character_id - Integer</h5>
+     <p>Unique ID of the character in the relationship</p></li>
+     <li><h5>tvshow_id - String</h5>
+     <p>Unique ID of the tvshow in the relationship</p></li>
+     <li><h5>description - String</h5>
+     <p>Small description of the nature of the relation</p></li>
+     <li><h5>tvshow - Relationship</h5>
+     <p>Relationships of the character to many tvshows</p></li>
+    </ul>
+  </li>
+<li>
+   <h3>CharacterTvComicXRef</h3>
+    <ul><h4>Rows:</h4>
+     <li><h5>character_id - Integer</h5>
+     <p>Unique ID of the character in the relationship</p></li>
+     <li><h5>comic_id - String</h5>
+     <p>Unique ID of the comic in the relationship</p></li>
+     <li><h5>description - String</h5>
+     <p>Small description of the nature of the relation</p></li>
+     <li><h5>comic - Relationship</h5>
+     <p>Relationships of the character to many comics</p></li>
     </ul>
   </li>
 </ul>
