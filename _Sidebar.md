@@ -28,6 +28,6 @@
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/Oscar-Muller">Oscar Muller - om3799</a></li>
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/Joe-Van-Loon">Joe Van Loon - jcv643</a></li>
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/Matthew-Stromberg">Matthew Stromberg - ms52895</a>
-<li><a href="https://github.com/stmayne/cs373-idb/wiki/Rory">Rory Trankler - crt685</a></li>
+<li><a href="https://github.com/stmayne/cs373-idb/wiki/Rory-Trankler">Rory Trankler - crt685</a></li>
 </ul>
   </ul>
