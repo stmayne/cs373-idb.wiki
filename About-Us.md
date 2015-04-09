@@ -2,7 +2,7 @@
 <h2>Group members:</h2>
 <p>
      <ul>
-          <li>Connor Lirot - ccl676</li>
+          <li><a href="https://github.com/stmayne/cs373-idb/wiki/About-Us/Connor">Connor Lirot - ccl676</a></li>
           <li>Stephen Mayne - stm732</li>
           <li>Oscar Muller - om3799</li>
           <li>Joe Van Loon - jcv643</li>
