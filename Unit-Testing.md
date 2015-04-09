@@ -39,7 +39,18 @@ Two identical Tv Shows are created. Similarly to the second test, the first Tv S
 Both a character and tvshow are created, and asserted that they are correctly commited to the database. Then a CharacterTvShowXRef object is created with the ids of the created character and tvshow. The reference is then commited and asserted that the CharacterTvShowXRef table contains that reference.
 
 ## test_CharactersXTvShows_2
-One tvshow is created as well as one character. Next, an assertion checks that the two created objects are correctly located in the database. Then, one CharacterTvShowXRef object is created for the relationship between the character and the tvshow. A query to the database to retrieve the created character and tvshow is then made and assertions to show that the character has one tvshows and that the tvshow has only one character is made.
+One tvshow is created along with one character. Next, an assertion checks that the two created objects are correctly located in the database. Then, one CharacterTvShowXRef object is created for the relationship between the character and the tvshow. A query to the database to retrieve the created character and tvshow is then made and assertions to show that the character has one tvshows and that the tvshow has only one character is made.
 
 ## test_CharactersXTvShows_3
-Two tvshows are created as well as one character. Next, an assertion checks that the three created objects are correctly located in the database. Then, two CharacterTvShowXRef objects are created one for each tv show each mapping to the same character. A query to the database to retrieve the created character and two tvshows are then made and assertions to show that the character has two tvshows and that the tvshows each has only one character is made.
+Two tvshows are created as well as one character. Next, an assertion checks that the three created objects are correctly located in the database. Then, two CharacterTvShowXRef objects are created (one for each tv show) each mapping to the same character. A query to the database is made to retrieve the created character and two tvshows. Then assertions are made to show that the character has two tvshows and that the tvshows each has only one character.
+
+# Characters to Comics relationship
+
+## test_CharactersXComics_1
+Both a character and comic are created, and asserted that they are correctly commited to the database. Then a CharacterComicXRef object is created with the ids of the created character and comic. The reference is then commited and asserted that the CharacterComicXRef table contains that reference.
+
+## test_CharactersXComics_2
+One comic is created along with one character. Next, an assertion checks that the two created objects are correctly located in the database. Then, one CharacterComicXRef object is created for the relationship between the character and the comic. A query to the database to retrieve the created character and comic are then made as well as assertions to show that the character has one comic and that the comic has only one character is made.
+
+## test_CharactersXComics_3
+Two comics are created as well as one character. Next, assertions check that the three created objects are correctly located in the database. Then, two CharacterComicXRef objects are created, one for each tv show, each mapping to the same character. A query to the database is made to retrieve the created character and the two comics. Then assertions are made to show that the character has two comics and that each comic has only one character.
