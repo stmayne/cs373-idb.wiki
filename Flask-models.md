@@ -61,3 +61,4 @@ Object that represents the many-many relationship between Character and Comic
 * **comic_id:** id of the comic 
 * **description:** small description of the nature between the relationship
 * **comic:** actual relationship to the comics, this is a list of comics
+<h3><a href="https://github.com/stmayne/cs373-idb/wiki/Home/">Back To Homepage</a></h3>
