@@ -1,4 +1,4 @@
-<img src="http://i.imgur.com/YKMN41d.jpg"/>
+<img src="http://i.imgur.com/D7og2uu.jpg"/>
 > UML diagram for Super Hero idb datatbase
 
 <h2>Tables</h2>
