@@ -18,7 +18,7 @@
      <p>The Universe in which this comic book mostly exists</p></li>
      <li><h5>Description- String</h5>
      <p>A short description of this comic book series</p></li>
-     <li><h5>nuissues- Integer</h5>
+     <li><h5>issues- Integer</h5>
      <p>The number of issues in this comic book series</p></li>
     </ul>
   </li>
@@ -37,9 +37,9 @@
      <p>The gender of this character</p></li>
      <li><h5>powers- PickleType</h5>
      <p>A short description of the super powers of this character</p></li>
-     <li><h5>description- Integer</h5>
+     <li><h5>description- String</h5>
      <p>A short description of the character</p></li>
-     <li><h5>picture- Integer</h5>
+     <li><h5>picture- String</h5>
      <p>A list of links to images for the profile page of this character separated by commas</p></li>
     </ul>
  </li>
@@ -58,7 +58,7 @@
      <p>The Universe in which this television show mostly exists</p></li>
      <li><h5>Description- String</h5>
      <p>A short description of this television show</p></li>
-     <li><h5>nuissues- Integer</h5>
+     <li><h5>issues- Integer</h5>
      <p>The number of issues(episodes) in this television show</p></li>
     </ul>
   </li>
