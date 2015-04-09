@@ -28,7 +28,7 @@ Each comic contains the following data:
 * **pubend:** the date the comic's publication ended
 * **universe:** the universe the comic takes place in
 * **description:** a description of the comic
-* **nuissues:** the number of issues
+* **issues:** the number of issues
 
 ##TvShows
 A model representing a Marvel TV show
@@ -39,9 +39,9 @@ Each show contains the following data:
 * **enddate:** when the show first aired
 * **universe:** the universe the show takes place in
 * **description:** a description of the show
-* **nuseasons:** the number of seasons of the show
-* **nuepisodes:** the number of episodes of the show
-* **broadcast:** the network the show is/was broadcasted on
+* **seasons:** the number of seasons of the show
+* **episodes:** the number of episodes of the show
+* **broadcaster:** the network the show is/was broadcasted on
 
 
 Two separete objects where created: "CharacterTvShowXRef" and "CharacterComicXRef". These two objects are used to represent relationships between our models while allowing more data to be added to the relationships.
