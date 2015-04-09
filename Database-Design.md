@@ -29,13 +29,13 @@
      <p>Unique ID for this character</p></li>
      <li><h5>name - String</h5>
      <p>The name of this comic book series</p></li>
-     <li><h5>aliases- String</h5>
+     <li><h5>aliases- PickleType</h5>
      <p>A list of other names/alter egos for this character separated by commas</p></li>
      <li><h5>alignment- String</h5>
      <p>The alignment of the character (eg: hero, villain, other)</p></li>
      <li><h5>gender- String</h5>
      <p>The gender of this character</p></li>
-     <li><h5>powers- Integer</h5>
+     <li><h5>powers- PickleType</h5>
      <p>A short description of the super powers of this character</p></li>
      <li><h5>description- Integer</h5>
      <p>A short description of the character</p></li>
