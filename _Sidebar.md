@@ -23,11 +23,11 @@
     <li>
       <strong><a href="/stmayne/cs373-idb/wiki/About-Us" class="wiki-page-link">About Us</a></strong>
  <ul>
-<li><a href="https://github.com/stmayne/cs373-idb/wiki/About-Us/Connor">Connor Lirot - ccl676</a></li>
-<li><a href="https://github.com/stmayne/cs373-idb/wiki/About-Us/Stephen">Stephen Mayne - stm732</a></li>
-<li><a href="https://github.com/stmayne/cs373-idb/wiki/About-Us/Oscar">Oscar Muller - om3799</a></li>
-<li><a href="https://github.com/stmayne/cs373-idb/wiki/About-Us/Joe">Joe Van Loon - jcv643</a></li>
-<li><a href="https://github.com/stmayne/cs373-idb/wiki/About-Us/Matthew">Matthew Stromberg - ms52895</a>
-<li><a href="https://github.com/stmayne/cs373-idb/wiki/About-Us/Rory">Rory Trankler - crt685</a></li>
+<li><a href="https://github.com/stmayne/cs373-idb/wiki/Connor-Lirot">Connor Lirot - ccl676</a></li>
+<li><a href="https://github.com/stmayne/cs373-idb/wiki/Stephen-Mayne">Stephen Mayne - stm732</a></li>
+<li><a href="https://github.com/stmayne/cs373-idb/wiki/Oscar-Muller">Oscar Muller - om3799</a></li>
+<li><a href="https://github.com/stmayne/cs373-idb/wiki/Joe-Van-Loon">Joe Van Loon - jcv643</a></li>
+<li><a href="https://github.com/stmayne/cs373-idb/wiki/Matthew-Stromberg">Matthew Stromberg - ms52895</a>
+<li><a href="https://github.com/stmayne/cs373-idb/wiki/Rory">Rory Trankler - crt685</a></li>
 </ul>
   </ul>
