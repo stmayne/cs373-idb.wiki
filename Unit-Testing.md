@@ -54,3 +54,5 @@ One comic is created along with one character. Next, an assertion checks that th
 
 ## test_CharactersXComics_3
 Two comics are created as well as one character. Next, assertions check that the three created objects are correctly located in the database. Then, two CharacterComicXRef objects are created, one for each tv show, each mapping to the same character. A query to the database is made to retrieve the created character and the two comics. Then assertions are made to show that the character has two comics and that each comic has only one character.
+
+<h3><a href="https://github.com/stmayne/cs373-idb/wiki/Home/">Back To Homepage</a></h3>
