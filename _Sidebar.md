@@ -2,6 +2,9 @@
     <li>
       <strong><a href="/stmayne/cs373-idb/wiki" class="wiki-page-link">Home</a></strong>
     </li>
+    <li>
+      <strong><a href="/stmayne/cs373-idb/wiki/Introduction" class="wiki-page-link">Introduction</a></strong>
+    </li>
 <li>
       <strong><a href="/stmayne/cs373-idb/wiki/Stack-Description" class="wiki-page-link">Stack Description</a></strong>
     </li>
@@ -10,9 +13,6 @@
     </li>
     <li>
       <strong><a href="/stmayne/cs373-idb/wiki/Flask-models" class="wiki-page-link">Flask models</a></strong>
-    </li>
-    <li>
-      <strong><a href="/stmayne/cs373-idb/wiki/Introduction" class="wiki-page-link">Introduction</a></strong>
     </li>
     <li>
       <strong><a href="/stmayne/cs373-idb/wiki/Page-Diagram" class="wiki-page-link">Page Diagram</a></strong>
