@@ -3,7 +3,7 @@
       <strong><a href="/stmayne/cs373-idb/wiki" class="wiki-page-link">Home</a></strong>
     </li>
 <li>
-      <strong><a href="/stmayne/cs373-idb/wiki/Stack-Description" class="wiki-page-link">Home</a></strong>
+      <strong><a href="/stmayne/cs373-idb/wiki/Stack-Description" class="wiki-page-link">Stack Description</a></strong>
     </li>
     <li>
       <strong><a href="/stmayne/cs373-idb/wiki/Database-Design" class="wiki-page-link">Database Design</a></strong>
