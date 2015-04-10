@@ -67,8 +67,30 @@ A call to getCharacterData on id 1 is made and the returned data string is loade
 A call to getCharacterData on two ids are made and the returned data string is each loaded into a dictionary. The keys are then looped to make sure that all the keys also appear on the other character. The same is done for the other character.
 
 ## test_apiCharacters_3
+A call to getCharacterData without an index is made and the resulting JSON is loaded as a dictionary. Assertions are then made to ensure that the dictionary has only one element. Then the "Characters" are loaded into another dictionary. Assertions are then made to ensure that there are the 10 characters in the database.
 
 
+# API Comics
+
+## test_apiComics_1
+A call to getComicsData on id 1 is made and the returned data string is loaded into a dictionary as a JSON. Assertions are then made to ensure that the data returned is the data expected.
+
+## test_apiComics_2
+A call to getComicsData on two ids are made and the returned data string is each loaded into a dictionary. The keys are then looped to make sure that all the keys also appear on the other comic. The same is done for the other comic.
+
+## test_apiComics_3
+A call to getComicsData without an index is made and the resulting JSON is loaded as a dictionary. Assertions are then made to ensure that the dictionary has only one element. Then the "Comics" are loaded into another dictionary. Assertions are then made to ensure that there are the 10 comics in the database.
+
+
+# API Shows
+## test_apiShows_1
+A call to getShowData on id 1 is made and the returned data string is loaded into a dictionary as a JSON. Assertions are then made to ensure that the data returned is the data expected.
+
+## test_apiShows_2
+A call to getShowData on two ids are made and the returned data string is each loaded into a dictionary. The keys are then looped to make sure that all the keys also appear on the other show. The same is done for the other show.
+
+## test_apiShows_3
+A call to getShowData without an index is made and the resulting JSON is loaded as a dictionary. Assertions are then made to ensure that the dictionary has only one element. Then the "Show" are loaded into another dictionary. Assertions are then made to ensure that there are the 10 show in the database.
 
 
 
