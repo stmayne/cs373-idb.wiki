@@ -55,4 +55,21 @@ One comic is created along with one character. Next, an assertion checks that th
 ## test_CharactersXComics_3
 Two comics are created as well as one character. Next, assertions check that the three created objects are correctly located in the database. Then, two CharacterComicXRef objects are created, one for each tv show, each mapping to the same character. A query to the database is made to retrieve the created character and the two comics. Then assertions are made to show that the character has two comics and that each comic has only one character.
 
+# API Characters
+
+## test_apiCharacters_1
+A call to getCharacterData on id 1 is made and the returned data string is loaded into a dictionary as a JSON. Assertions are then made to ensure that the data returned is the data expected.
+
+## test_apiCharacters_1
+A call to getCharacterData on id 1 is made and the returned data string is loaded into a dictionary. Assertions are then made to ensure that the data returned is the data expected.
+
+## test_apiCharacters_2
+A call to getCharacterData on two ids are made and the returned data string is each loaded into a dictionary. The keys are then looped to make sure that all the keys also appear on the other character. The same is done for the other character.
+
+## test_apiCharacters_3
+
+
+
+
+
 <h3><a href="https://github.com/stmayne/cs373-idb/wiki/Home/">Back To Homepage</a></h3>
