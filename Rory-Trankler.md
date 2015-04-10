@@ -1,5 +1,5 @@
  <ul><h3>Stats</h3>
-                    <li>Commits: 10</li>
+                    <li>Commits: 21</li>
                     <li>Issues: 0</li>
                     <li>Unit Tests: 0</li>
                 </ul>
