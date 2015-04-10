@@ -1,6 +1,7 @@
 # Superheroes
 Superheroes API is a way to access information about Marvel superheroes and villains, including characters,
 comic books, and TV shows.
+The API specification is detailed at [here](http://docs.superheroes.apiary.io/).
 
 # Characters
 Characters from the **Superheroes DB**
