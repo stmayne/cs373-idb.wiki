@@ -6,20 +6,20 @@ comic books, and TV shows.
 Character related resources of the **Superheroes API**
 
 ##Character Collection [/characters/]
-A list of all characters in the database. The list is inside a dictionary and can be accesssed using the
+A list of all characters in the database. The list is inside a dictionary and can be accessed using the
 "Characters" key. The list contains the names and ids of each character in the database. The id can be
 used to look up a character or in a link to a page, for example.
 
 ##Character [/characters/{id}]
 Info on a given character in the Marvel universe. The info is in a dictionary with keys such as
-"aliases" and "name." Also contains a list of relaled comics at the key "comics" and related shows
+"aliases" and "name." Also contains a list of related comics at the key "comics" and related shows
 at the key "shows."
 
 # Group Comic Books
 Comic book related resources of the **Superheroes API**
 
 ##Comic Book Collection [/comics/]
-A list of all comic books in the database. The list is inside a dictionary and can be accesssed using the
+A list of all comic books in the database. The list is inside a dictionary and can be accessed using the
 "Comics" key. The list contains the names and ids of each comic in the database. The id can be
 used to look up a comic or in a link to a page, for example.
 
@@ -38,5 +38,3 @@ used to look up a show or in a link to a page, for example.
 ##TV show [/shows/{id}]
 Info on a given Marvel TV show. The info is in a dictionary with keys such as
 "broadcaster" and "name." Also contains a list of related characters at the key "characters."
-
-### Retrieve a TV show [GET]
