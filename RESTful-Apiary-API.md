@@ -16,9 +16,6 @@ Info on a given character in the Marvel universe. The info is in a dictionary wi
 "aliases" and "name." Also contains a list of relaled comics at the key "comics" and related shows
 at the key "shows."
 
-+ Parameters
-    + id (required, number, `1`) ... Unique integer ID for the character.
-
 ### Retrieve a character [GET]
 
 # Group Comic Books
@@ -33,9 +30,6 @@ used to look up a comic or in a link to a page, for example.
 ##Comic Book [/comics/{id}]
 Info on a given Marvel comic book. The info is in a dictionary with keys such as
 "issues" and "name." Also contains a list of related characters at the key "characters."
-
-+ Parameters
-    + id (required, number, `1`) ... Unique integer ID for the comic book.
 
 ### Retrieve a comic book [GET]
         
@@ -52,8 +46,5 @@ used to look up a show or in a link to a page, for example.
 ##TV show [/shows/{id}]
 Info on a given Marvel TV show. The info is in a dictionary with keys such as
 "broadcaster" and "name." Also contains a list of related characters at the key "characters."
-
-+ Parameters
-    + id (required, number, `1`) ... Unique integer ID for the TV show.
 
 ### Retrieve a TV show [GET]
