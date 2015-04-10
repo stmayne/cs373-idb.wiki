@@ -11,6 +11,6 @@
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/Database-Design">Database Design</a></li>
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/Page-Diagram">Page Diagram</a></li>
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/About-Us">About Us</a></li>
-<li><a href="https://github.com/stmayne/cs373-idb/wiki/Stack-Overview">Stack Overview</a></li>
+<li><a href="https://github.com/stmayne/cs373-idb/wiki/Stack-Description">Stack Description</a></li>
 </ul>
 </p>
