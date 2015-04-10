@@ -2,6 +2,9 @@
 Superheroes API is a way to access information about Marvel superheroes and villains, including characters,
 comic books, and TV shows. The API specification is detailed [here](http://docs.superheroes.apiary.io/).
 
+# How To Use
+The three endpoints are: http://superheroes-idb.tk/characters/{id}, http://superheroes-idb.tk/comics/{id}, http://superheroes-idb.tk/shows/{id}. The id is optional. If you provide an id, you will get the data for that specific object in that domain. If you omit an id, you will get a list of all objects in that domain. The response will be a JSON object containing either a dictionary(for individual objects), or a list of dictionaries(for collections).
+
 # Characters
 Characters from the **Superheroes DB**
 
