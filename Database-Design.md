@@ -89,4 +89,21 @@
     </ul>
   </li>
 </ul>
+<li>
+  <h2>Design</h2>
+  <p>Since the Marvel universe is very large, encompasing many different forms of media and even many more charavters.We choose to implement the Characters , Comics and TV Show entities in an effort to make the relationships between them show.
+
+For the Characters we choose some of the most basic elements that each superhero/villan has ,i.e Powers, Universe, Aliases, etc. 
+
+For the TV Shows we chose elements that one might be looking for when searching for TV Show such as : date of broadcasting, number of episodes , number of season , etc.
+
+Similarly with comics we chose elements that one might look for in a Comic book : date of publication, number of volumes, number of issues, etc.
+
+For our relationships we opted to use Association Objects over typical Link Tables because this allowed us to add more information in the relationship, such as a description that describes the nature of the relationship between the two entietes.
+
+This also allows us for easy backreference , so that our api code becomes cleaner and more efficient.
+
+  </p>
+</li>
+
 <h3><a href="https://github.com/stmayne/cs373-idb/wiki/Home/">Back To Homepage</a></h3>
