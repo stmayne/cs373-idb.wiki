@@ -89,7 +89,7 @@
     </ul>
   </li>
 </ul>
-<li>
+
   <h1>Design</h1>
   <p>
 Since the Marvel universe is very large, encompassing many different forms of media and even many more characters. We choose to implement the Characters, Comics and TV Show entities in an effort to make the relationships between them show.
@@ -104,6 +104,6 @@ For our relationships we opted to use Association Objects over typical Link Tabl
 This also allows us for easy back reference, so that our API code becomes cleaner and more efficient.
 
   </p>
-</li>
+
 
 <h3><a href="https://github.com/stmayne/cs373-idb/wiki/Home/">Back To Homepage</a></h3>
