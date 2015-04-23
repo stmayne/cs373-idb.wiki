@@ -24,6 +24,9 @@
       <strong><a href="/stmayne/cs373-idb/wiki/Unit-Testing" class="wiki-page-link">Unit Testing</a></strong>
     </li>
     <li>
+      <strong><a href="/stmayne/cs373-idb/wiki/Search-Function" class="wiki-page-link">Search Function</a></strong>
+    </li>
+    <li>
       <strong><a href="/stmayne/cs373-idb/wiki/About-Us" class="wiki-page-link">About Us</a></strong>
  <ul>
 <li><a href="https://github.com/stmayne/cs373-idb/wiki/Connor-Lirot">Connor Lirot - ccl676</a></li>
