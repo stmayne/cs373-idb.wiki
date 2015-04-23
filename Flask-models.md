@@ -6,7 +6,7 @@ We made Flask models to represent three categories of content: Characters, Comic
 A model representing a superhero, villain, or other character.
 
 Each character contains the following data:
-* **id**: the id of the character
+* **id**: the id of the character in the database
 * **name:** the name of the character
 * **universe:** the universe the character exist in
 * **aliases:** any other names the character goes by
@@ -22,6 +22,7 @@ Each character contains the following data:
 A model representing a Marvel comic
 
 Each comic contains the following data:
+* **id**: the id of the comic in the database
 * **name:** the name of the comic
 * **volume:** the comic's volume number
 * **pubstart:** the date the comic was first published
@@ -34,6 +35,7 @@ Each comic contains the following data:
 A model representing a Marvel TV show
 
 Each show contains the following data:
+* **id**: the id of the show in the database
 * **name:** the name of the show
 * **startdate:** when the show first aired
 * **enddate:** when the show first aired
