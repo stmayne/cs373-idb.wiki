@@ -98,7 +98,7 @@ For the Characters we choose some of the most basic elements that each superhero
 
 For the TV Shows we chose elements that one might be looking for when searching for TV Show such as: date of broadcasting, number of episodes, number of season, etc.
 
-Similarly with comics we chose elements that one might look for in a Comic book: date of publication, number of volumes, number of issues, etc.
+Similarly with Comics we chose elements that one might look for in a Comic book: date of publication, number of volumes, number of issues, etc.
 
 For our relationships we opted to use Association Objects over typical Link Tables because this allowed us to add more information in the relationship, such as a description that describes the nature of the relationship between the two entities.
 This also allows us for easy back reference, so that our API code becomes cleaner and more efficient.
