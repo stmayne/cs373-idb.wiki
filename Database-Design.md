@@ -90,8 +90,8 @@
   </li>
 </ul>
 <li>
-  <h2>Design</h2>
-  <p>Since the Marvel universe is very large, encompasing many different forms of media and even many more charavters.We choose to implement the Characters , Comics and TV Show entities in an effort to make the relationships between them show.
+  <h1>Design</h1>
+  <p>Since the Marvel universe is very large, encompasing many different forms of media and even many more characters.We choose to implement the Characters , Comics and TV Show entities in an effort to make the relationships between them show.
 
 For the Characters we choose some of the most basic elements that each superhero/villan has ,i.e Powers, Universe, Aliases, etc. 
 
