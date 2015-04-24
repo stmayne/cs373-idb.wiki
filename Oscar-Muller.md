@@ -1,6 +1,6 @@
 <ul><h3>Stats</h3>
-                    <li>Commits: 17</li>
-                    <li>Issues: 13</li>
+                    <li>Commits: 22</li>
+                    <li>Issues: 17</li>
                     <li>Unit Tests: 8</li>
                 </ul>
 <ul><h3>Responsibilities</h3>
