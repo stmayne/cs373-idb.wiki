@@ -92,6 +92,24 @@ A call to getShowData on two ids are made and the returned data string is each l
 ## test_apiShows_3
 A call to getShowData without an index is made and the resulting JSON is loaded as a dictionary. Assertions are then made to ensure that the dictionary has only one element. Then the "Show" are loaded into another dictionary. Assertions are then made to ensure that there are the 10 show in the database.
 
+# Search
 
+## test_andSearch_1
+A Character model and a list of search words with only one element are made. andSearch() is then called on the model and the searchWords list that we just created. We assert that the results from the function call is a list and that the elements of the list are dictionaries.
+
+## test_andSearch_2
+A Character model and a list with two elements of search words are made. andSearch() is then called on the model and the searchWords list that we just created. Assertions are made to ensure that the character returned by our function call is indeed the character expected based on both elements on the list of searchWords.
+
+## test_andSearch_3
+A Comic model and a list of search words are made. andSearch() is then called on the model and the searchWords list that we just created. Assertions are made to ensure that the comic returned by our function call is indeed the comic expected based on the elements on the list of searchWords.
+
+## test_andSearch_4
+A Character model and a list with two elements of search words with only two elements are made. orSearch() is then called on the model and the searchWords list that we just created. We assert that the results from the function call is a list and that the elements of the list are dictionaries.
+
+## test_andSearch_5
+A Comic model and a list with two elements of search words are made. orSearch() is then called on the model and the searchWords list that we just created. Assertions are made to ensure that the character returned by our function call is indeed the comic expected based on at least element on the list of searchWords.
+
+## test_andSearch_6
+A Character model and a list with two elements of search words with only two elements are made. orSearch() is then called on the model and the searchWords list that we just created.  Assertions are made to ensure that the character returned by our function call is indeed the character expected based on at least one element on the list of searchWords.
 
 <h3><a href="https://github.com/stmayne/cs373-idb/wiki/Home/">Back To Homepage</a></h3>
